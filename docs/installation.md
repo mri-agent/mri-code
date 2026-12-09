@@ -1,12 +1,28 @@
 # Installation
 
-`mri-code` has no installer. The skills are plain folders: make them visible to your agent,
-once, at the user level. Symlinks keep them up to date with a simple `git pull`.
+`mri-code` has no installer of its own. Install it as a Claude Code plugin, or make the plain
+skill folders visible to your agent, once, at the user level.
 
-## Claude Code, for every project
+## Claude Code plugin
+
+The repository is a plugin (`.claude-plugin/plugin.json`) and a one-plugin marketplace
+(`.claude-plugin/marketplace.json`):
 
 ```bash
-git clone https://github.com/MatioRIGARD/mri-code.git ~/mri-code
+claude plugin marketplace add mri-agent/mri-code      # add #vX.Y.Z to pin a release
+claude plugin install mri-code@mri-code
+```
+
+Plugin skills are namespaced: `/mri-code:mri-code-brainstorm`. To try a clone without
+installing it: `claude --plugin-dir ~/mri-code`. Update: `claude plugin marketplace update
+mri-code`; remove: `claude plugin uninstall mri-code@mri-code`.
+
+## Claude Code, plain skills for every project
+
+Symlinks keep them up to date with a simple `git pull`, without the `mri-code:` prefix.
+
+```bash
+git clone https://github.com/mri-agent/mri-code.git ~/mri-code
 mkdir -p ~/.claude/skills ~/.claude/agents
 ln -s ~/mri-code/skills/* ~/.claude/skills/
 ln -s ~/mri-code/agents/*.md ~/.claude/agents/

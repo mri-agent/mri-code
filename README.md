@@ -25,15 +25,25 @@ step and keep control; the agent brings the method.
 
 ## Quickstart (Claude Code)
 
+The repository is a Claude Code plugin and its own marketplace:
+
 ```bash
-git clone https://github.com/MatioRIGARD/mri-code.git ~/mri-code
+claude plugin marketplace add mri-agent/mri-code
+claude plugin install mri-code@mri-code
+```
+
+Open Claude Code in any project and start with **`/mri-code:mri-code-brainstorm`**: each step
+suggests the next one. Resume anytime with **`/mri-code:mri-code-resume`**. Update with
+`claude plugin marketplace update mri-code`.
+
+Prefer plain skills without the `mri-code:` prefix? Clone and link them instead:
+
+```bash
+git clone https://github.com/mri-agent/mri-code.git ~/mri-code
 mkdir -p ~/.claude/skills ~/.claude/agents
 ln -s ~/mri-code/skills/* ~/.claude/skills/
 ln -s ~/mri-code/agents/*.md ~/.claude/agents/
 ```
-
-Open Claude Code in any project and start with **`/mri-code-brainstorm`**: each step suggests
-the next one. Resume anytime with **`/mri-code-resume`**. Update with `git -C ~/mri-code pull`.
 
 > Other harnesses, per-project install, update and removal → **[docs/installation.md](docs/installation.md)**.
 
@@ -52,6 +62,7 @@ skills/
   mri-code-shared/     files several skills read: models.md, constitution.md, templates/
 agents/                Claude Code agents the skills dispatch work to
 docs/                  skill catalogue, installation, maintenance
+.claude-plugin/        Claude Code plugin manifest and its one-plugin marketplace
 ```
 
 ## Documentation

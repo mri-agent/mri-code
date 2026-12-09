@@ -1,0 +1,13 @@
+{
+  "name": "mri-code",
+  "description": "The mri-code plugin: from an idea to a shipped Python project, one skill at a time.",
+  "owner": {
+    "name": "Mathieu RIGARD"
+  },
+  "plugins": [
+    {
+      "name": "mri-code",
+      "source": "./"
+    }
+  ]
+}
