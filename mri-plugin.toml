@@ -1,0 +1,6 @@
+# Plugin manifest read by the mri-core installer and by mri-publish (format 1).
+# The release tag must be v{version}; .claude-plugin/plugin.json takes it at export.
+format = 1
+name = "mri-code"
+version = "0.5.0"
+description = "Turn an idea into a shipped Python project, one skill at a time: brainstorm, design, plan, test-first implementation, review."

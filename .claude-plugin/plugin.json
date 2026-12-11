@@ -1,11 +1,18 @@
 {
   "name": "mri-code",
   "displayName": "mri-code",
-  "version": "0.4.0",
   "description": "Turn an idea into a shipped Python project, one skill at a time: brainstorm, design, plan, test-first implementation, review.",
-  "author": { "name": "Mathieu RIGARD" },
+  "author": {
+    "name": "Mathieu RIGARD"
+  },
   "homepage": "https://github.com/mri-agent/mri-code",
   "repository": "https://github.com/mri-agent/mri-code",
   "license": "Apache-2.0",
-  "keywords": ["skills", "tdd", "python", "workflow"]
+  "keywords": [
+    "skills",
+    "tdd",
+    "python",
+    "workflow"
+  ],
+  "version": "0.5.0"
 }
